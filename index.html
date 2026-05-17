@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Skill Agency — $3K Clients in 48 Hours</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap');
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #0a0a0a; color: #fff; line-height: 1.5; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 30px; }
+        
+        /* NAV */
+        nav { padding: 20px 0; border-bottom: 1px solid #222; }
+        .logo { font-weight: 800; font-size: 1.3rem; color: #ffd700; }
+        
+        /* HERO */
+        .hero { padding: 80px 0 60px; position: relative; overflow: hidden; }
+        .hero::before {
+            content: ''; position: absolute; top: -50%; right: -20%; width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(255,215,0,0.1) 0%, transparent 70%); pointer-events: none;
+        }
+        .eyebrow { color: #ffd700; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; }
+        .hero h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); font-weight: 900; line-height: 1; margin-bottom: 30px; letter-spacing: -2px; }
+        .hero h1 span { color: #ffd700; }
+        .hero-sub { font-size: 1.3rem; color: #888; max-width: 600px; margin-bottom: 40px; }
+        .cta-row { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+        .btn-primary { background: #ffd700; color: #0a0a0a; padding: 18px 40px; font-weight: 800; text-decoration: none; border-radius: 4px; font-size: 1rem; transition: all 0.3s; }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(255,215,0,0.3); }
+        .btn-secondary { color: #fff; padding: 18px 40px; font-weight: 600; text-decoration: none; border: 1px solid #333; border-radius: 4px; }
+        .trust { margin-top: 50px; display: flex; gap: 40px; flex-wrap: wrap; }
+        .trust-item { display: flex; align-items: center; gap: 10px; color: #666; font-size: 0.9rem; }
+        .trust-item::before { content: '✓'; color: #ffd700; font-weight: bold; }
+        
+        /* SECTIONS */
+        .section { padding: 100px 0; }
+        .section-light { background: #f5f5f5; color: #0a0a0a; }
+        .section-dark { background: #111; }
+        
+        h2 { font-size: 2.5rem; font-weight: 800; margin-bottom: 30px; letter-spacing: -1px; }
+        .section-light h2 { color: #0a0a0a; }
+        
+        /* GRID */
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        @media (max-width: 768px) { .grid-2 { grid-template-columns: 1fr; gap: 40px; } }
+        
+        /* STATS */
+        .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin: 60px 0; }
+        .stat { text-align: center; padding: 40px; background: #111; border: 1px solid #222; border-radius: 8px; }
+        .stat-number { font-size: 3rem; font-weight: 900; color: #ffd700; }
+        .stat-label { color: #666; margin-top: 10px; font-size: 0.9rem; }
+        
+        /* FEATURES */
+        .feature { padding: 30px; border-left: 3px solid #ffd700; margin: 20px 0; background: rgba(255,215,0,0.05); }
+        .feature h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; color: #fff; }
+        .feature p { color: #888; font-size: 0.95rem; }
+        .section-light .feature { background: #fff; border-left-color: #0a0a0a; }
+        .section-light .feature h3 { color: #0a0a0a; }
+        .section-light .feature p { color: #666; }
+        
+        /* TESTIMONIAL */
+        .testi { background: #ffd700; color: #0a0a0a; padding: 60px; border-radius: 8px; margin: 40px 0; }
+        .testi-text { font-size: 1.4rem; font-weight: 600; line-height: 1.4; margin-bottom: 20px; }
+        .testi-author { font-weight: 800; }
+        
+        /* PRICING */
+        .price-card { background: #fff; color: #0a0a0a; padding: 60px; border-radius: 12px; text-align: center; max-width: 500px; margin: 0 auto; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+        .price-card .price { font-size: 5rem; font-weight: 900; color: #0a0a0a; line-height: 1; }
+        .price-card .price span { font-size: 1.5rem; vertical-align: top; }
+        .price-card .original { text-decoration: line-through; color: #999; margin: 20px 0; }
+        .price-features { text-align: left; margin: 30px 0; }
+        .price-features li { list-style: none; padding: 12px 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 10px; }
+        .price-features li::before { content: '→'; color: #ffd700; font-weight: bold; }
+        
+        /* FOOTER */
+        footer { padding: 60px 0; text-align: center; color: #666; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+    <nav><div class="container"><div class="logo">SKILL AGENCY™</div></div></nav>
+    
+    <section class="hero">
+        <div class="container">
+            <div class="eyebrow">You're Already Too Slow</div>
+            <h1>Land <span>$3,000 Clients</span> in 48 Hours Using AI Skills You Build in an Afternoon</h1>
+            <p class="hero-sub">The complete system for creating client-ready AI automations without coding, without developers, and without the 8-week timelines that kill agency profits.</p>
+            <div class="cta-row">
+                <a href="#" class="btn-primary">Get The Blueprint — $297</a>
+                <a href="#" class="btn-secondary">Watch Demo</a>
+            </div>
+            <div class="trust">
+                <div class="trust-item">30-Day Guarantee</div>
+                <div class="trust-item">No Coding Required</div>
+                <div class="trust-item">247+ Agencies Enrolled</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark">
+        <div class="container">
+            <div class="grid-2">
+                <div>
+                    <h2>The Agency Model Is Broken</h2>
+                    <p style="color: #888; font-size: 1.1rem; margin-bottom: 20px;">Traditional agencies are trapped in a cycle of hiring developers, managing complex projects, and watching margins disappear.</p>
+                    <p style="color: #888; font-size: 1.1rem;">Meanwhile, skill agencies deliver the same value in 1/10th the time — using AI agents that do the work.</p>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-number">73%</div>
+                        <div class="stat-label">Faster Delivery</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">85%</div>
+                        <div class="stat-label">Profit Margin</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">$3K+</div>
+                        <div class="stat-label">Avg. Project</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light">
+        <div class="container">
+            <h2>What's Inside The Blueprint</h2>
+            <div class="grid-2">
+                <div>
+                    <div class="feature">
+                        <h3>The Skill Audit System</h3>
+                        <p>Identify $3,000+ opportunities in any business during a 15-minute conversation.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Rapid Build Framework</h3>
+                        <p>Go from client call to working skill in 2-4 hours using proven templates.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Proposal Templates</h3>
+                        <p>Copy-paste documents that close 70%+ of prospects without negotiation.</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="feature">
+                        <h3>White-Label Deployment</h3>
+                        <p>Deliver skills under your client's brand with professional packaging.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Scaling Systems</h3>
+                        <p>Hire other skill builders to fulfill while you focus on acquisition.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Agency Community</h3>
+                        <p>Network with 247+ skill agencies sharing leads and strategies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="testi">
+                <div class="testi-text">"Built my first client skill in 3 hours. Charged $2,500. Client thought I had a team of developers. It's just me and OpenClaw."</div>
+                <div class="testi-author">— Marcus T., Skill Agency Owner</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light">
+        <div class="container">
+            <div class="price-card">
+                <div style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; color: #666; margin-bottom: 20px;">Complete Agency System</div>
+                <div class="original">Regular Price $997</div>
+                <div class="price"><span>$</span>297</div>
+                <p style="color: #666; margin: 20px 0;">One client pays for this. Everything else is profit.</p>
+                <ul class="price-features">
+                    <li>Complete 3-Module Training</li>
+                    <li>Skill Audit Framework</li>
+                    <li>Proposal Templates</li>
+                    <li>Pricing Calculator</li>
+                    <li>White-Label License</li>
+                    <li>Agency Community Access</li>
+                </ul>
+                <a href="#" class="btn-primary" style="display: block; text-align: center;">Start Your Skill Agency</a>
+                <p style="font-size: 0.85rem; color: #999; margin-top: 20px;">30-Day "First Client" Guarantee</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 7MilesDigital | anthonyc@agentmail.to</p>
+        </div>
+    </footer>
+</body>
+</html>
